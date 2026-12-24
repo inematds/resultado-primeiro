@@ -30,6 +30,25 @@ Resultado Primeiro es un kit para quienes presentan informes a la dirección, li
 
 Practica con los casos simulados de [dirección](exemplos/diretoria.md) y [ventas](exemplos/venda.md). Para establecer un proceso reutilizable, sigue el [Playbook](PLAYBOOK.md). Las plantillas y el Playbook están en portugués.
 
+## Qué incluye el kit
+
+Este kit te ayuda a preparar, con modelos y textos en portugués, informes, diapositivas y propuestas que abren desde el inicio con lo que cambió, la evidencia y la decisión que necesitas. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Ficha de preparación (en portugués)](kit/ficha.md)**: reúne la decisión, el resultado, el impacto, las fuentes, los riesgos y el siguiente paso, con una frase de apertura para completar.
+- **[Informe de una página](kit/relatorio.md)**: trae los campos del informe para la dirección: resultado y solicitud, impacto, evidencia, opciones y siguiente paso.
+- **[Presentación de cinco diapositivas](kit/slides.md)**: muestra qué va en cada diapositiva, desde el resultado hasta quién hace qué, y cómo abrir la exposición.
+- **[Propuesta comercial](kit/proposta.md)**: organiza la oferta en cinco partes, desde el objetivo del cliente hasta el siguiente paso, con la medida de éxito acordada.
+- **[Instrucción preparada para IA (en portugués)](kit/PROMPT.md)**: orienta a tu IA para convertir tus notas en un borrador y marcar lo que falta confirmar.
+- **[Verificación de 30 segundos](kit/checklist.md)**: enumera ocho puntos para que revises antes de enviar, como la fuente, la incertidumbre, el plazo y la claridad de la solicitud.
+
+**Qué más incluye**
+
+- **[Caso de dirección (en portugués)](exemplos/diretoria.md)**: muestra el antes y el después de una solicitud ficticia para ampliar un piloto, que es una prueba a pequeña escala.
+- **[Caso de venta (en portugués)](exemplos/venda.md)**: muestra una propuesta ficticia en la que la ganancia todavía es una meta y se medirá en un piloto de cuatro semanas.
+- **[Playbook (en portugués)](PLAYBOOK.md)**: enseña a armar la carpeta, repetir el proceso en cada decisión y comprobar si otra persona entiende la apertura.
+
 ## El proceso de principio a fin
 
 1. 🧠 Abre la [ficha](kit/ficha.md) y anota la decisión, los datos y las fuentes.

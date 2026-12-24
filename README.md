@@ -30,6 +30,25 @@ Resultado Primeiro é um kit para quem apresenta relatórios à diretoria, lider
 
 Pratique com os casos simulados de [diretoria](exemplos/diretoria.md) e [venda](exemplos/venda.md). Para montar um fluxo reutilizável, siga o [Playbook](PLAYBOOK.md).
 
+## O que vem no kit
+
+Este kit serve para preparar, com modelos e textos em português, relatórios, slides e propostas que já abrem com o que mudou, a prova e a decisão que você precisa. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Ficha de preparação](kit/ficha.md)**: reúne decisão, resultado, impacto, fontes, riscos e próximo passo, com uma frase de abertura para completar.
+- **[Relatório de uma página](kit/relatorio.md)**: traz os campos do relatório para a diretoria: resultado e pedido, impacto, evidência, opções e próximo passo.
+- **[Apresentação de cinco slides](kit/slides.md)**: mostra o que entra em cada slide, do resultado até quem faz o quê, e como abrir a fala.
+- **[Proposta comercial](kit/proposta.md)**: organiza a oferta em cinco partes, do objetivo do cliente ao próximo passo, com a medida de sucesso combinada.
+- **[Pedido pronto para IA](kit/PROMPT.md)**: orienta a sua IA a transformar anotações em rascunho e a marcar o que falta confirmar.
+- **[Conferência de 30 segundos](kit/checklist.md)**: lista oito pontos para você checar antes de enviar, como fonte, incerteza, prazo e clareza do pedido.
+
+**O que vem junto**
+
+- **[Caso de diretoria](exemplos/diretoria.md)**: mostra o antes e o depois de um pedido fictício para ampliar um piloto, que é um teste em pequena escala.
+- **[Caso de venda](exemplos/venda.md)**: mostra uma proposta fictícia em que o ganho ainda é meta e será medido em um piloto de quatro semanas.
+- **[Playbook](PLAYBOOK.md)**: ensina a montar a pasta, repetir o processo a cada decisão e testar se outra pessoa entende a abertura.
+
 ## O processo, do início ao fim
 
 1. 🧠 Abra a [ficha](kit/ficha.md) e preencha a decisão, os dados e as fontes.

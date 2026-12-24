@@ -30,6 +30,25 @@ Resultado Primeiro is a kit for anyone who presents reports to senior leadership
 
 Practise with the simulated [leadership briefing](exemplos/diretoria.md) and [sales pitch](exemplos/venda.md). Follow the [Playbook](PLAYBOOK.md) to set up a repeatable workflow. The templates and Playbook are in Portuguese.
 
+## What’s in the kit
+
+This kit helps you prepare, with templates and texts in Portuguese, reports, slides and proposals that open with what changed, the evidence and the decision you need. Here’s what you get:
+
+**The main pieces**
+
+- **[Preparation worksheet (in Portuguese)](kit/ficha.md)**: gathers the decision, result, impact, sources, risks and next step, with an opening sentence to complete.
+- **[One-page report](kit/relatorio.md)**: provides the fields for the report to the executive team: result and request, impact, evidence, options and next step.
+- **[Five-slide presentation](kit/slides.md)**: shows what goes on each slide, from the result to who does what, and how to open your talk.
+- **[Business proposal](kit/proposta.md)**: organizes the offer into five parts, from the client’s objective to the next step, with the agreed measure of success.
+- **[Ready-made prompt for AI (in Portuguese)](kit/PROMPT.md)**: guides your AI to turn notes into a draft and flag what still needs to be confirmed.
+- **[30-second check](kit/checklist.md)**: lists eight points for you to check before sending, such as source, uncertainty, timeframe and clarity of the request.
+
+**What comes with it**
+
+- **[Executive case (in Portuguese)](exemplos/diretoria.md)**: shows the before and after of a fictional request to expand a pilot, which is a small-scale test.
+- **[Sales case (in Portuguese)](exemplos/venda.md)**: shows a fictional proposal in which the gain is still a target and will be measured in a four-week pilot.
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: teaches you how to set up the folder, repeat the process for each decision and test whether someone else understands the opening.
+
 ## The process from start to finish
 
 1. 🧠 Open the [worksheet](kit/ficha.md) and fill in the decision, data and sources.
