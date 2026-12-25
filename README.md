@@ -30,6 +30,13 @@ Resultado Primeiro é um kit para quem apresenta relatórios à diretoria, lider
 
 Pratique com os casos simulados de [diretoria](exemplos/diretoria.md) e [venda](exemplos/venda.md). Para montar um fluxo reutilizável, siga o [Playbook](PLAYBOOK.md).
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Dá para preencher tudo à mão, sem pagar nada ao projeto. A IA é opcional: se quiser um rascunho, você cola o pedido pronto na IA que já usa, e vale o limite ou o preço do seu plano. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Transforma suas anotações em rascunho de relatório, slides ou proposta. Cada conversa gasta o limite do plano da IA que você escolher.
+- **⚙️ Programa, sem IA:** Os modelos são arquivos de texto. Você lê, copia e preenche no seu editor de texto ou de slides, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para preparar, com modelos e textos em português, relatórios, slides e propostas que já abrem com o que mudou, a prova e a decisão que você precisa. Para isso, você recebe:

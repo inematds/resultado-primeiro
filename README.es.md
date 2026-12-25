@@ -30,6 +30,13 @@ Resultado Primeiro es un kit para quienes presentan informes a la dirección, li
 
 Practica con los casos simulados de [dirección](exemplos/diretoria.md) y [ventas](exemplos/venda.md). Para establecer un proceso reutilizable, sigue el [Playbook](PLAYBOOK.md). Las plantillas y el Playbook están en portugués.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Puedes llenar todo a mano, sin pagarle nada al proyecto. La IA es opcional: si quieres un borrador, pegas la instrucción preparada en la IA que ya usas, y aplica el límite o el precio de tu plan. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Convierte tus notas en un borrador de informe, diapositivas o propuesta. Cada conversación consume el límite del plan de la IA que elijas.
+- **⚙️ Programa, sin IA:** Las plantillas son archivos de texto. Las lees, las copias y las llenas en tu editor de texto o de diapositivas, sin gastar IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a preparar, con modelos y textos en portugués, informes, diapositivas y propuestas que abren desde el inicio con lo que cambió, la evidencia y la decisión que necesitas. Para eso, recibes lo siguiente:

@@ -30,6 +30,13 @@ Resultado Primeiro is a kit for anyone who presents reports to senior leadership
 
 Practise with the simulated [leadership briefing](exemplos/diretoria.md) and [sales pitch](exemplos/venda.md). Follow the [Playbook](PLAYBOOK.md) to set up a repeatable workflow. The templates and Playbook are in Portuguese.
 
+## How much it costs
+
+The guide and the kit are free. You can fill in everything by hand, without paying the project anything. AI is optional: if you want a draft, you paste the ready-made prompt into the AI you already use, and your plan's limit or price applies. Check the price on the official website.
+
+- **🧠 AI:** Optional. Turns your notes into a draft report, slides or proposal. Each conversation uses up the limit of the plan for the AI you choose.
+- **⚙️ Software, no AI:** The templates are text files. You read, copy and fill them in using your text or slide editor, without using any AI.
+
 ## What’s in the kit
 
 This kit helps you prepare, with templates and texts in Portuguese, reports, slides and proposals that open with what changed, the evidence and the decision you need. Here’s what you get:
